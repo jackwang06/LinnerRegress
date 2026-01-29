@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+EOFLinear 
+
+# 创建并写入忽略规则
+cat <<EOF > .gitignore
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
